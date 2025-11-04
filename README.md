@@ -1,4 +1,5 @@
 # Tao of Founders Knowledge Explorer
+Video Explanation: https://www.loom.com/share/d152b74c4f71
 
 > AI-powered knowledge exploration and synthesis system for Tao of Founders Substack. Query thousands of markdown files and generate daily content.
 
